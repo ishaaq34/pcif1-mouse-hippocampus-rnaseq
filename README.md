@@ -9,14 +9,6 @@ RNA sequencing was performed on hippocampal tissue from wild-type (WT) and PCIF1
 
 Differential gene expression analysis used both batches. Alternative splicing analysis used batch 2 to compare KO with WT under control conditions and each genotype's 1-hour group with its own control.
 
-## Folder layout
-
-| Folder | Contents |
-| --- | --- |
-| [`gene-expression/`](gene-expression/) | HISAT2, featureCounts, DESeq2, and expression plots (scripts 01–06) |
-| [`alternative-splicing/`](alternative-splicing/) | STAR, rMATS, maser, and splicing plots (scripts 11–19) |
-
-Run each workflow from its own folder so its relative paths resolve. Both alignment scripts look for trimmed reads under `Trim_galore/` relative to that folder.
 
 ## Gene expression
 
