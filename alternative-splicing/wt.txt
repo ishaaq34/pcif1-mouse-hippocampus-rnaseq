@@ -1,0 +1,1 @@
+WT/WT_A.bam,WT/WT_B.bam,WT/WT_C.bam
