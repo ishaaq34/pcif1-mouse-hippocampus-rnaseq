@@ -12,7 +12,7 @@ Differential gene expression analysis used both batches. Alternative splicing an
 
 ## Gene expression
 
-The 30 sample prefixes are listed in [`sample_id.txt`](gene-expression/sample_id.txt). FastQC was used for read quality checks, and Trim Galore was used for trimming. The alignment and counting scripts use the GRCm39 primary-assembly genome and GENCODE M36 primary-assembly annotation.
+The 30 sample prefixes are listed in [`sample_id.txt`](gene-expression/sample_id.txt). FastQC was used for read quality checks, and Trim Galore was used for trimming. The alignment and counting scripts use the [`GRCm39 primary-assembly`](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M36/GRCm39.primary_assembly.genome.fa.gz) genome and GENCODE M36 primary-assembly annotation.
 
 1. [`01_HISAT2_FeatureCounts_RNAseq.sh`](gene-expression/01_HISAT2_FeatureCounts_RNAseq.sh) aligns trimmed reads with HISAT2, counts fragments per gene with featureCounts, and summarizes alignment quality with Qualimap and MultiQC.
 2. [`02_DESeq2_Differential_Gene_Expression.R`](gene-expression/02_DESeq2_Differential_Gene_Expression.R) annotates genes and fits DESeq2 models using raw counts with batch in the design and ComBat-seq-adjusted counts. It generates PCA plots before and after correction and exports differential expression results from the corrected model to CSV and Excel.
