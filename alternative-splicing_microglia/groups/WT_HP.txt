@@ -1,0 +1,1 @@
+star_r/LIB159807_23MGTLLT3_S5_L008_star_rAligned.sortedByCoord.out.bam,star_r/LIB159811_23MGTLLT3_S9_L008_star_rAligned.sortedByCoord.out.bam,star_r/LIB159815_23MGTLLT3_S13_L008_star_rAligned.sortedByCoord.out.bam
