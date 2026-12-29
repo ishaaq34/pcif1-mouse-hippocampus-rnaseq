@@ -43,8 +43,8 @@ Differential alternative splicing was analyzed in RNA-seq data from the hippocam
 | KO_CTX vs. WT_CTX | PCIF1 genotype-associated splicing differences in the cortex |
 | WT_CTX vs. WT_HP | Tissue-associated splicing differences between the cortex and hippocampus in WT mice |
 
-1. [`02_STAR_GRCm39_M39_Alignment.sh`](alternative-splicing/tissue-comparisons/02_STAR_GRCm39_M39_Alignment.sh) aligns trimmed reads to the mouse GRCm39 reference genome using GENCODE M39 annotation and STAR two-pass alignment, generating coordinate-sorted BAM files. Sample prefixes are listed in [`sample_id.txt`](alternative-splicing/tissue-comparisons/sample_id.txt).
-2. [`03_rMATS_Differential_Splicing.sh`](alternative-splicing/tissue-comparisons/03_rMATS_Differential_Splicing.sh) performs the three pairwise differential splicing comparisons using rMATS-turbo. The BAM membership files for [KO_HP](alternative-splicing/tissue-comparisons/groups/KO_HP.txt), [WT_HP](alternative-splicing/tissue-comparisons/groups/WT_HP.txt), [KO_CTX](alternative-splicing/tissue-comparisons/groups/KO_CTX.txt) and [WT_CTX](alternative-splicing/tissue-comparisons/groups/WT_CTX.txt) define the experimental groups.
+1. [`01_STAR_GRCm39_M39_Alignment.sh`](alternative-splicing_microglia/02_STAR_GRCm39_M39_Alignment.sh) aligns trimmed reads to the mouse GRCm39 reference genome using GENCODE M39 annotation and generating coordinate-sorted BAM files. Sample prefixes are listed in [`sample_id.txt`](alternative-splicing_microglia/sample_id.txt).
+2. [`02_rMATS_Differential_Splicing.sh`](alternative-splicing_microglia/03_rMATS_Differential_Splicing.sh) performs the three pairwise differential splicing comparisons using rMATS-turbo. The BAM membership files for [KO_HP](alternative-splicing_microglia/groups/KO_HP.txt), [WT_HP](alternative-splicing_microglia/groups/WT_HP.txt), [KO_CTX](alternative-splicing_microglia/groups/KO_CTX.txt) and [WT_CTX](alternative-splicing_microglia/groups/WT_CTX.txt) define the experimental groups.
 
 
 
