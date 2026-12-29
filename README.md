@@ -33,5 +33,21 @@ The 30 sample prefixes are listed in [`sample_id.txt`](gene-expression/sample_id
 6. [`18_rMATS_maser_ThreeRing_Splicing_Events_Donut.R`](alternative-splicing/18_rMATS_maser_ThreeRing_Splicing_Events_Donut.R) shows the proportions of different splicing event types in the three comparisons as a three-ring donut plot.
 7. [`19_rMATS_Sashimi_Plot.sh`](alternative-splicing/19_rMATS_Sashimi_Plot.sh) generates sashimi plots for selected skipped-exon events in *C4b* and *St6galnac6*.
 
+# Differential alternative splicing in hippocampal and cortical microglia 
+
+Differential alternative splicing was analyzed in RNA-seq data from the hippocampus (HP) and cortex (CTX) of PCIF1 KO  and WT mice. Twelve RNA-seq libraries were included, with three libraries in each of the four genotype–tissue groups.
+
+| Comparison | Biological question |
+| --- | --- |
+| KO_HP vs. WT_HP | PCIF1 genotype-associated splicing differences in the hippocampus |
+| KO_CTX vs. WT_CTX | PCIF1 genotype-associated splicing differences in the cortex |
+| WT_CTX vs. WT_HP | Tissue-associated splicing differences between the cortex and hippocampus in WT mice |
+
+1. [`02_STAR_GRCm39_M39_Alignment.sh`](alternative-splicing/tissue-comparisons/02_STAR_GRCm39_M39_Alignment.sh) aligns trimmed reads to the mouse GRCm39 reference genome using GENCODE M39 annotation and STAR two-pass alignment, generating coordinate-sorted BAM files. Sample prefixes are listed in [`sample_id.txt`](alternative-splicing/tissue-comparisons/sample_id.txt).
+2. [`03_rMATS_Differential_Splicing.sh`](alternative-splicing/tissue-comparisons/03_rMATS_Differential_Splicing.sh) performs the three pairwise differential splicing comparisons using rMATS-turbo. The BAM membership files for [KO_HP](alternative-splicing/tissue-comparisons/groups/KO_HP.txt), [WT_HP](alternative-splicing/tissue-comparisons/groups/WT_HP.txt), [KO_CTX](alternative-splicing/tissue-comparisons/groups/KO_CTX.txt) and [WT_CTX](alternative-splicing/tissue-comparisons/groups/WT_CTX.txt) define the experimental groups.
+
+
+
+
 
 
