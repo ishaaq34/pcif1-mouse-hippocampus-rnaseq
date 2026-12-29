@@ -56,7 +56,6 @@ STAR \
 --runMode genomeGenerate \
 --genomeFastaFiles "$genome" \
 --sjdbGTFfile "$gtf" \
---sjdbOverhang 149 \
 --genomeDir star_r/mm_star
 
 echo "STAR genome index completed."
