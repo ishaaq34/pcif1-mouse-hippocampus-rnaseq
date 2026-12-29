@@ -26,7 +26,7 @@ rmats.py \
 --b2 wt.txt \
 --gtf star_r/gencode.vM36.annotation.gtf \
 -t paired \
---readLength 150 \
+--readLength 151 \
 --variable-read-length \
 --nthread "$threads" \
 --task both \
